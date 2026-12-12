@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #faf8f2;
+  --color-forest: #254d3c;
+  --color-burgundy: #782f40;
+  --color-gold: #c6a76b;
+  --color-beige: #ede6da;
+  --color-charcoal: #252525;
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  background-color: #faf8f2;
+  color: #252525;
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #faf8f2;
+  color: #252525;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle hero winter sparkle — tasteful, faint, year-round friendly */
+@keyframes gentleDrift {
+  0% {
+    transform: translate3d(0, -6px, 0) scale(0.95);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.45;
+  }
+  80% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate3d(8px, 68px, 0) scale(1.05);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-gentle-drift {
+    animation: none !important;
+    opacity: 0.25 !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.animate-gentle-drift {
+  animation: gentleDrift 11s ease-in-out infinite;
+}
+
+/* Editorial scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #faf8f2;
+}
+::-webkit-scrollbar-thumb {
+  background: #d7cec0;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c6a76b;
+}

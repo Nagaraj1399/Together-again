@@ -1,0 +1,6 @@
+{
+  "name": "Together, Again",
+  "description": "Reconnect. Discover. Create Memories. An editorial social connection and AI memory-making app for private circles, digital scrapbooks, and local gatherings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
